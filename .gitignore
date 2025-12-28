@@ -1,0 +1,10 @@
+# Python generated files
+__pycache__
+/__pycache__/
+
+# Virtual environment directory
+venv/
+
+# Database files and folders
+*.db
+.db/
